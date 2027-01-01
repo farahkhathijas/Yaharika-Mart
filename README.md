@@ -6,7 +6,7 @@ Yaharika Mart is a hyperlocal collaborative neighborhood commerce platform desig
 
 ---
 
-## 🌟 Key Hackathon Features
+##  Key Hackathon Features
 
 ### 1. Cross-Vendor Stock Swap
 When a customer orders an item that is low in stock or out of stock at their primary selected shop, the platform's backend matching engine auto-matches the request with the nearest merchant in the neighborhood. Stock is swapped seamlessly so that the customer is fulfilled, while the primary vendor retains a portion of the margin rather than losing the sale.
